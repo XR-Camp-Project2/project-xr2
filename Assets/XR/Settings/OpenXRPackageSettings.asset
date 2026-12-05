@@ -281,7 +281,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Android
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -26348,7 +26348,7 @@ MonoBehaviour:
   m_Name: tvOS
   m_EditorClassIdentifier: 
   features:
-  - {fileID: 1196042856488382749}
+  - {fileID: 2157716937136747241}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -26470,7 +26470,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: feeef8d85de8db242bdda70cc7ff5acd, type: 3}
   m_Name: OculusTouchControllerProfile Android
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: Oculus Touch Controller Profile
   version: 0.0.1
   featureIdInternal: com.unity.openxr.feature.input.oculustouch
@@ -29104,7 +29104,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Standalone
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -29285,7 +29285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Standalone
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -56990,7 +56990,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 076937beb8763d94790d2e9cc1248ac8, type: 3}
   m_Name: ARSessionFeature Android
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 'Meta Quest: Session'
   version: 0.1.0
   featureIdInternal: com.unity.openxr.feature.arfoundation-meta-session
@@ -57131,7 +57131,7 @@ MonoBehaviour:
   m_Name: iPhone
   m_EditorClassIdentifier: 
   features:
-  - {fileID: -6263602589795641675}
+  - {fileID: 164143385826439271}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -77740,7 +77740,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Standalone
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -79690,25 +79690,25 @@ MonoBehaviour:
   m_Name: Metro
   m_EditorClassIdentifier: 
   features:
-  - {fileID: -7169434204748415914}
-  - {fileID: 7423663853612449726}
-  - {fileID: -7179270593342806596}
-  - {fileID: -8876420797712227245}
-  - {fileID: 1669067683958130427}
-  - {fileID: 5728236976691072278}
-  - {fileID: 2794994905523285428}
-  - {fileID: 8933899568254388402}
-  - {fileID: 689114913348689992}
-  - {fileID: -157898427585259826}
-  - {fileID: 2312159107265121552}
-  - {fileID: -5297551017801815177}
-  - {fileID: -505214811565963776}
-  - {fileID: -8391555494655521022}
-  - {fileID: 331984884401711029}
-  - {fileID: -2672040704711543203}
-  - {fileID: -8654328686184755493}
-  - {fileID: 4374186659953911425}
-  - {fileID: 4037660596645650561}
+  - {fileID: 8253978607205851980}
+  - {fileID: 7543340726430497801}
+  - {fileID: -6463516360095664646}
+  - {fileID: -1661996438059536865}
+  - {fileID: -365933501413929409}
+  - {fileID: -6375828002862433259}
+  - {fileID: 4359055617808869411}
+  - {fileID: 8275084091209121062}
+  - {fileID: 7987661291127935435}
+  - {fileID: -8925475672624008933}
+  - {fileID: 3031483163481365483}
+  - {fileID: -6789534513295374927}
+  - {fileID: 1847001491095908992}
+  - {fileID: -9116974037054155925}
+  - {fileID: -1319319504501736131}
+  - {fileID: -7790193469007267003}
+  - {fileID: 353509417704931008}
+  - {fileID: -643175563323099364}
+  - {fileID: 5144380335086848874}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -84303,7 +84303,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Standalone
   m_EditorClassIdentifier: 
-  m_enabled: 1
+  m_enabled: 0
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -87618,7 +87618,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Android
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -104414,42 +104414,42 @@ MonoBehaviour:
   m_Name: Standalone
   m_EditorClassIdentifier: 
   features:
-  - {fileID: -4720160825633608656}
-  - {fileID: -7520538221915291599}
-  - {fileID: 2816542600778913222}
-  - {fileID: 477642690021242212}
-  - {fileID: -7599750971577942152}
-  - {fileID: 4624265333304749375}
-  - {fileID: -8479095669193429939}
-  - {fileID: -9195687003099657493}
-  - {fileID: 4157975049955120327}
-  - {fileID: 8727897372398336592}
-  - {fileID: 5090179472438450809}
-  - {fileID: 2444713906407992218}
-  - {fileID: 7410403638366567764}
-  - {fileID: -326709343406821628}
-  - {fileID: 8277930764469769170}
-  - {fileID: -3970273829629344862}
-  - {fileID: 5223037025100963285}
-  - {fileID: -681499765478456251}
-  - {fileID: 2516133700439118628}
-  - {fileID: -8163505096391096476}
-  - {fileID: 2429058499813720337}
-  - {fileID: 5641554952387969511}
-  - {fileID: -2262460659424195906}
+  - {fileID: 7845858118033473161}
+  - {fileID: 8806600507934796801}
+  - {fileID: -3068710773212043824}
+  - {fileID: -7914123911117485937}
+  - {fileID: 3218965863085844927}
+  - {fileID: -4517795442417216820}
+  - {fileID: 4257857777857666958}
+  - {fileID: 5796250142543728191}
+  - {fileID: 214006141050697232}
+  - {fileID: 2946002869911501498}
+  - {fileID: 7293556005967257213}
+  - {fileID: 6198352242622885927}
+  - {fileID: 9203192650032402449}
+  - {fileID: -8795072375310755344}
+  - {fileID: -8070957550369955813}
+  - {fileID: -2774252903631538571}
+  - {fileID: 6670432191912816168}
+  - {fileID: -1998355908859903072}
+  - {fileID: -5272534465248300699}
+  - {fileID: 4889223904330682599}
+  - {fileID: 6372467051931456266}
+  - {fileID: -8890665698646179415}
+  - {fileID: -8726010824187664547}
   - {fileID: -4391401630512258057}
   - {fileID: 8101960415182733758}
   - {fileID: -6345870696042409799}
   - {fileID: 5440178391362678062}
-  - {fileID: -3712768210048950514}
-  - {fileID: -7772765251734847652}
-  - {fileID: -1412825566571349365}
-  - {fileID: -9114750036795034142}
-  - {fileID: -8045907452619898704}
-  - {fileID: -6402135735021228452}
-  - {fileID: 7180451121266912960}
-  - {fileID: -2181359292572981002}
-  - {fileID: 5896885494776147601}
+  - {fileID: -3091084949509295012}
+  - {fileID: 2691113881641468670}
+  - {fileID: 791185925819137517}
+  - {fileID: -1877455798858550940}
+  - {fileID: 7093724614048352264}
+  - {fileID: -5857218892967493255}
+  - {fileID: -3677260608364522037}
+  - {fileID: -1650284757690177035}
+  - {fileID: 6223332180342264417}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -110258,7 +110258,7 @@ MonoBehaviour:
   m_Name: VisionOS
   m_EditorClassIdentifier: 
   features:
-  - {fileID: 7577333803881911672}
+  - {fileID: 3247806283589834291}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
@@ -112863,7 +112863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Android
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -113573,7 +113573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323d71788dcf5ca4b9cb3c4a90e38335, type: 3}
   m_Name: OpenXRLifeCycleFeature Standalone
   m_EditorClassIdentifier: 
-  m_enabled: 0
+  m_enabled: 1
   nameUi: 
   version: 0.1.0
   featureIdInternal: MetaOpenXR-OpenXRLifeCycle
@@ -119620,41 +119620,41 @@ MonoBehaviour:
   m_Name: Android
   m_EditorClassIdentifier: 
   features:
-  - {fileID: 3210647444089132008}
-  - {fileID: -6787884654659429608}
+  - {fileID: -969455038019305649}
+  - {fileID: -1205982999197920899}
   - {fileID: 7460074261542420589}
-  - {fileID: 8701943842715330902}
-  - {fileID: 5143456534853219420}
-  - {fileID: -1213775415719085056}
-  - {fileID: -594303490029197209}
-  - {fileID: -2858896736763413335}
-  - {fileID: 5777636303484660105}
-  - {fileID: 5745453752176939649}
-  - {fileID: -7937868587281285575}
-  - {fileID: -7669494975899456362}
-  - {fileID: -2777089407837654692}
-  - {fileID: 5823609060710161471}
-  - {fileID: 5000600685702350109}
-  - {fileID: 4965361646739643926}
-  - {fileID: 696692695314223248}
-  - {fileID: 2747557493269920859}
-  - {fileID: -7149106430985433261}
-  - {fileID: 4641130573070461222}
-  - {fileID: -1221678649062658524}
-  - {fileID: 9167800348516237600}
+  - {fileID: -5260761651778021064}
+  - {fileID: -3186283046538734718}
+  - {fileID: -5966211090248528867}
+  - {fileID: 6068459944521135352}
+  - {fileID: 2030841394068035354}
+  - {fileID: 8764073122602026601}
+  - {fileID: 1530245091949225503}
+  - {fileID: -7195872972750156361}
+  - {fileID: -2141899995956962222}
+  - {fileID: -939555689498587843}
+  - {fileID: -8468209253513933904}
+  - {fileID: -5230805866999405517}
+  - {fileID: -7353369877469204820}
+  - {fileID: -8108999008682414341}
+  - {fileID: -3834525243750170212}
+  - {fileID: 8890639670257498691}
+  - {fileID: -404334652315608703}
+  - {fileID: -2440698919482814500}
+  - {fileID: 4070143114749146601}
   - {fileID: -1102500605287223372}
   - {fileID: 297289630020062481}
   - {fileID: 7228155376627710288}
   - {fileID: -4803959618460424963}
   - {fileID: 1036785895846378180}
-  - {fileID: 1461418693834794671}
-  - {fileID: 5578612119126012848}
-  - {fileID: -8616992835498914003}
-  - {fileID: 3115841928115321351}
-  - {fileID: -5416257189460679661}
-  - {fileID: 8919566246759125972}
-  - {fileID: 3969948460544406771}
-  - {fileID: 6172370347231154086}
+  - {fileID: -7316492618072469657}
+  - {fileID: -2597823520744869768}
+  - {fileID: -3454003431033325152}
+  - {fileID: 718142374343537036}
+  - {fileID: 1182863699535554989}
+  - {fileID: 3454810736977190168}
+  - {fileID: 4287803312143729785}
+  - {fileID: -7995909425121121442}
   m_renderMode: 1
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:
